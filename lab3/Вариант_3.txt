@@ -1,0 +1,2 @@
+Последняя цифра номера зачётной книжки - 3 - 
+•	если последняя цифра 3 или 8: https://www.kaggle.com/datasets/emmarex/plantdisease Класс 0: Pepper_bell_Bacterial_spot, Класс 1: Potato__healthy, Класс 2: Pepper_bell_healthy

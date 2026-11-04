@@ -1,0 +1,4 @@
+Нечётное -
+a)	Оценка вероятности диагностики диабета у человека https://www.kaggle.com/datasets/alexteboul/diabetes-health-indicators-dataset Класс: Diabetes_012. Класс отрицательный – 0 (no diabetes – нет диабета), класс положительный – 1 & 2 (prediabetes – преддиабетическое состояние & diabetes - диабет).
+b)	Оценка уровня физического развития людей разного возраста: https://www.kaggle.com/datasets/kukuroo3/body-performance-data Метка класса: class.
+c)	Качество вина: https://archive.ics.uci.edu/ml/datasets/Wine+Quality предсказываемое значение – качество (Quality), файл winequality-white.csv;
