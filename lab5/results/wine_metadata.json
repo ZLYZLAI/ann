@@ -1,0 +1,23 @@
+{
+  "selected_configs": {
+    "RF": 1,
+    "GB": 2,
+    "MLP": [
+      64,
+      32
+    ]
+  },
+  "local_positions": [
+    7,
+    6
+  ],
+  "seed": 42,
+  "background_n": 64,
+  "shap_background_by_model": {
+    "RF": "train leaf frequencies",
+    "GB": "64 train rows",
+    "MLP": "64 train rows"
+  },
+  "shap_summary_n": 160,
+  "data_sha256": "76c3f809815c17c07212622f776311faeb31e87610d52c26d87d6e361b169836"
+}

@@ -1,0 +1,4 @@
+﻿Модель,Алгоритм,Шкала,Background,Summary n,Макс. ошибка суммы,"Время, с"
+RF,"Tree SHAP, tree_path_dependent",Баллы quality,Частоты train в листьях,160,2.1316282072803006e-14,1.3784636249984032
+GB,"Tree SHAP, interventional",Баллы quality,64,160,1.5608870640448913e-08,0.07779354199738009
+MLP,"Permutation SHAP, 8 циклов",Баллы quality,64,160,1.0658141036401503e-14,0.8865797920007026
